@@ -1,0 +1,130 @@
+/* Floating button */
+.voice-assistant-button {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7f7cff, #ff9fb2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 9999;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+
+.assistant-avatar {
+  font-size: 28px;
+}
+
+/* Main container */
+.voice-assistant-interface {
+  position: fixed;
+  bottom: 100px;
+  right: 24px;
+  width: 360px;
+  height: 520px;
+  background: #fff;
+  border-radius: 22px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.35);
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 9999;
+}
+
+.voice-assistant-interface.open {
+  display: flex;
+}
+
+/* Header */
+.assistant-header {
+  padding: 14px 18px;
+  background: linear-gradient(135deg, #7f7cff, #ff9fb2);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.assistant-header h4 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.assistant-header span {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* Chat area */
+.assistant-chat-container {
+  flex: 1;
+  padding: 14px;
+  overflow-y: auto;
+  background: #f6f7fb;
+}
+
+/* Messages */
+.message {
+  max-width: 80%;
+  padding: 10px 14px;
+  border-radius: 14px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.message.user {
+  background: #7f7cff;
+  color: white;
+  margin-left: auto;
+  border-bottom-right-radius: 4px;
+}
+
+.message.ai {
+  background: white;
+  color: #333;
+  margin-right: auto;
+  border-bottom-left-radius: 4px;
+}
+
+/* Controls */
+.assistant-controls {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  background: #fff;
+  border-top: 1px solid #eee;
+}
+
+.assistant-controls button {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background: #7f7cff;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Footer */
+.assistant-footer {
+  padding: 10px;
+  background: #fff;
+  border-top: 1px solid #eee;
+}
+
+.assistant-footer textarea {
+  width: 100%;
+  height: 40px;
+  resize: none;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  padding: 8px 10px;
+  font-size: 14px;
+  outline: none;
+}
